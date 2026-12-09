@@ -24,7 +24,7 @@ The homepage (`/`) is rendered by [`_layouts/onepage.liquid`](_layouts/onepage.l
 | Research questions | [`_data/research.yml`](_data/research.yml) |
 | Talks | [`_data/talks.yml`](_data/talks.yml) |
 | News | one file per item in [`_news/`](_news/) |
-| CV | replace [`assets/pdf/cv.pdf`](assets/pdf/cv.pdf) |
+| CV | replace [`assets/pdf/cv_academic.pdf`](assets/pdf/cv_academic.pdf) and [`assets/pdf/cv_industry.pdf`](assets/pdf/cv_industry.pdf); the CV button opens a window to choose one. Keep [`assets/pdf/cv.pdf`](assets/pdf/cv.pdf) as a copy of the academic CV so old links still work |
 | Email, Scholar, ORCID, GitHub, LinkedIn | [`_config.yml`](_config.yml) (`email`, `scholar_userid`, `orcid_id`, `github_username`, `linkedin_username`) |
 | Colours and fonts | the `:root` block at the top of [`assets/onepage/site.css`](assets/onepage/site.css) |
 | Hero figure | the inline `<svg>` in [`_layouts/onepage.liquid`](_layouts/onepage.liquid) |

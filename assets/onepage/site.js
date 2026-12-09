@@ -90,4 +90,29 @@
       if (section) observer.observe(section);
     });
   }
+  // CV chooser. Without JavaScript (or without <dialog>) the CV links open the academic PDF.
+  var cvDialog = document.getElementById("cv-dialog");
+  if (cvDialog && typeof cvDialog.showModal === "function") {
+    each(document.querySelectorAll("[data-cv-open]"), function (link) {
+      link.setAttribute("aria-haspopup", "dialog");
+      link.addEventListener("click", function (event) {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return;
+        event.preventDefault();
+        cvDialog.showModal();
+      });
+    });
+    each(cvDialog.querySelectorAll("[data-cv-close]"), function (button) {
+      button.addEventListener("click", function () { cvDialog.close(); });
+    });
+    each(cvDialog.querySelectorAll(".cv-option"), function (option) {
+      option.addEventListener("click", function () { cvDialog.close(); });
+    });
+    // A click on the backdrop (outside the panel) closes the dialog.
+    cvDialog.addEventListener("click", function (event) {
+      if (event.target !== cvDialog) return;
+      var r = cvDialog.getBoundingClientRect();
+      var inside = event.clientX >= r.left && event.clientX <= r.right && event.clientY >= r.top && event.clientY <= r.bottom;
+      if (!inside) cvDialog.close();
+    });
+  }
 })();

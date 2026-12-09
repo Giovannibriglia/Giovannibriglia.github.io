@@ -1,7 +1,15 @@
 # Talks shown on the homepage, newest first.
+- when: Dec 2026
+  title: "Causality-Driven Reinforcement Learning: Foundations and Methods for Safe AI"
+  where: University of Melbourne · invited by Guang Hu and Chenyuan Zhang
+
+- when: Dec 2026
+  title: Scaling Multi-Agent Epistemic Planning with GNN-based Heuristics
+  where: University of Melbourne · invited by Guang Hu and Chenyuan Zhang
+
 - when: Sep 2026
   title: When, Why, and How Causality Is Needed in Reinforcement Learning
-  where: OXCAV seminar, University of Oxford
+  where: OXCAV seminar, University of Oxford · invited
 
 - when: Sep 2026
   title: A vision of causality in multi-agent reinforcement learning
